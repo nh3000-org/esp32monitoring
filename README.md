@@ -15,5 +15,12 @@ SNMP SERVER - https://github.com/slayercat/GoSNMPServer
 NATS - https://github.com/nats-io/nats-server
 
 - For messaging, local nodes on the SNMP SERVERm that can connect to a master server for outside distribution
+- Queues
+- - NODE-<NODEID>
+- - SERVER
+
+- Commands
+- - ADD - To add A device to monitoring
+  - REMOVE - To remove a device from monitoring
 
   
