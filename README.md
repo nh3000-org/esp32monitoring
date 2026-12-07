@@ -16,7 +16,7 @@ NATS - https://github.com/nats-io/nats-server
 
 - For messaging, local nodes on the SNMP SERVERm that can connect to a master server for outside distribution
 - Queues
-- - NODE-<NODEID>
+- - NODE<NODEID>
 - - SERVER
 
 - Commands
