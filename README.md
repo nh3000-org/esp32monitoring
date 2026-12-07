@@ -14,14 +14,16 @@ SNMP SERVER - https://github.com/slayercat/GoSNMPServer
 
 NATS - https://github.com/nats-io/nats-server
 
+All messages are in JSON format with individual commands embedded
+
 - For messaging, local nodes on the SNMP SERVERm that can connect to a master server for outside distribution
 - Queues
-  - NODES
-  - SERVER
+  - NODES - Process local
+  - SERVER - Pass errors and status to server by node id
 
 - Nodes Commands
   - ADD - To add A device to monitoring
   - REMOVE - To remove a device from monitoring
-  - SNMP 
+  - SNMP - To process SNMP commands to a device
 
   
