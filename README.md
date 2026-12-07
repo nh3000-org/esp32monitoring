@@ -2,6 +2,18 @@
 
 A project to use ESP32 micro-controllers to monitor a network and report using a ssh terminal dashboard and NATS to move results out of the network for public comsumption.
 
+Encryption
+
+Post Quantum Encryption is used to inhibit AI from Breaking security
+
 Uses:
 
 SNMP SERVER - https://github.com/slayercat/GoSNMPServer
+
+- Provides smtp services for all devices that support MIBS.  Can be used for control in the TUI if supportedm ex:  PDU for power control
+
+NATS - https://github.com/nats-io/nats-server
+
+- For messaging, local nodes on the SNMP SERVERm that can connect to a master server for outside distribution
+
+  
