@@ -20,7 +20,7 @@ NATS - https://github.com/nats-io/nats-server
 
 All messages are in JSON format with individual commands embedded
 
-- For messaging, local nodes on the SNMP SERVERm that can connect to a master server for outside distribution
+- For messaging, local nodes on the SNMP SERVER that can connect to a master server for outside distribution
 - Queues
   - NODES - Process local
   - SERVER - Pass errors and status to server by node id
