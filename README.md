@@ -10,6 +10,16 @@ Encryption
 
 Post Quantum Encryption is used to inhibit AI from Breaking security
 
+# Generate ML-DSA-65 private key
+openssl genpkey -algorithm mldsa65 -out mldsa-privatekey.pem
+
+# Extract public key
+openssl pkey -in mldsa-privatekey.pem -pubout -out mldsa-publickey.pem
+
+# Create self-signed certificate
+openssl req -new -x509 -key mldsa-privatekey.pem -out mldsa65.crt -days 365 \
+  -subj "/CN=pq-test.example.com"   
+
 Uses:
 
 SNMP SERVER - https://github.com/slayercat/GoSNMPServer
