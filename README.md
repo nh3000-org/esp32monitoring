@@ -10,7 +10,7 @@ Uses:
 
 SNMP SERVER - https://github.com/slayercat/GoSNMPServer
 
-- Provides smtp services for all devices that support MIBS.  Can be used for control in the TUI if supportedm ex:  PDU for power control
+- Provides smtp services for all devices that support MIBS.  Can be used for control in the TUI if supported, ex:  PDU for power control
 
 NATS - https://github.com/nats-io/nats-server
 
