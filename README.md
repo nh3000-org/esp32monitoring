@@ -2,6 +2,10 @@
 
 A project to use ESP32 micro-controllers to monitor a network and report using a ssh terminal dashboard and NATS to move results out of the network for public comsumption.
 
+Scheduling
+
+Scheduled tasks are implemented using GO's threads. One thread per device monitored.  Sends SNMP and ping's then waits for reply
+
 Encryption
 
 Post Quantum Encryption is used to inhibit AI from Breaking security
