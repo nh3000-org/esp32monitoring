@@ -2,9 +2,11 @@
 
 A project to use ESP32 micro-controllers to monitor a network and report using a ssh terminal dashboard and NATS to move results out of the network for public comsumption.
 
+The system uses ESP32 micro-controllers to collect in-network statistics.  It scans its network daily for new devices using ping and SNMP walk to identify devices.  The local NATS server is updated with the devices and status.  Errors are propagated to a MASTER NATS Server for remidation.
+
 Scheduling
 
-Scheduled tasks are implemented using GO's threads. One thread per device monitored.  Sends SNMP and ping's then waits for reply
+Scheduled tasks are implemented using GO's threads. One thread per device monitored.  Traps and queries SNMP and  sends ping's then waits for reply.  Supports PDU configurations to remotely cycle power to a device as a first line of recovery.
 
 Encryption
 
@@ -39,5 +41,11 @@ All messages are in JSON format with individual commands embedded
   - ADD - To add A device to monitoring
   - REMOVE - To remove a device from monitoring
   - SNMP - To process SNMP commands to a device
+
+- Proposed Communications
+  - Local Agents collect data and update local NATS
+  - Local NATS updates SERVER NATS
+  - Local NATS scans SERVER NATS for new COMMANDS
+  - Local NATS stores SERVER and LOCAL commands and executes
 
   
