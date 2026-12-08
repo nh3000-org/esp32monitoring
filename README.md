@@ -4,13 +4,13 @@ A project to use ESP32 micro-controllers to monitor a network and report using a
 
 The system uses ESP32 micro-controllers to collect in-network statistics.  It scans its network daily for new devices using ping and SNMP walk to identify devices.  The local NATS server is updated with the devices and status.  Errors are propagated to a MASTER NATS Server for remidation.
 
-Scheduling
+# Scheduling
 
 Scheduled tasks are implemented using GO's threads. One thread per device monitored.  Traps and queries SNMP and  sends ping's then waits for reply.  Supports PDU configurations to remotely cycle power to a device as a first line of recovery.
 
-Encryption
+# Encryption
 
-Post Quantum Encryption is used to inhibit AI from Breaking security
+Post Quantum Encryption is used to inhibit AI from Breaking security.  Perform key generation on a developers machine, the esp32 is too slow for this process.
 
 # Generate ML-DSA-65 private key
 openssl genpkey -algorithm mldsa65 -out mldsa-privatekey.pem
