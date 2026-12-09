@@ -6,15 +6,15 @@ import (
 
 	"github.com/gosnmp/gosnmp"
 	"github.com/sirupsen/logrus"
-	"github.com/slayercat/GoSNMPServer"
-	"github.com/slayercat/GoSNMPServer/mibImps"
+	"github.com/nh3000-org/snmp"
+	"github.com/nh3000-org/snmp/mibImps"
 	"github.com/urfave/cli/v2"
 )
 
 func makeApp() *cli.App {
 	return &cli.App{
-		Name:        "gosnmpserver",
-		Description: "an example server of gosnmp",
+		Name:        "NH300SNMP",
+		Description: "NH300SNMP Server",
 		Commands: []*cli.Command{
 			{
 				Name:    "RunServer",
