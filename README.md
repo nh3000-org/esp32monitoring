@@ -1,8 +1,8 @@
-# esp32monitoring
+# monitoring
 
-A project to use ESP32 micro-controllers to monitor a network and report using a ssh terminal dashboard and NATS to move results out of the network for public comsumption.
+A project to monitor a network and report using a ssh terminal dashboard and NATS to move results out of the network for public comsumption.
 
-The system uses ESP32 micro-controllers to collect in-network statistics.  It scans its network daily for new devices using ping and SNMP walk to identify devices.  The local NATS server is updated with the devices and status.  Errors are propagated to a MASTER NATS Server for remidation.
+The system uses most archetetures to collect in-network statistics.  It scans its network daily for new devices using ping and SNMP walk to identify devices.  The local NATS server is updated with the devices and status.  Errors are propagated to a MASTER NATS Server for remidation.
 
 # Scheduling
 
@@ -34,13 +34,14 @@ All messages are in JSON format with individual commands embedded
 
 - For messaging, local nodes on the SNMP SERVER that can connect to a master server for outside distribution
 - Queues
-  - NODES - Process local
+  - NODES - Process commands in network
   - SERVER - Pass errors and status to server by node id
 
 - Nodes Commands
   - ADD - To add A device to monitoring
   - REMOVE - To remove a device from monitoring
   - SNMP - To process SNMP commands to a device
+  - SCAN - To scan a network
 
 - Proposed Communications
   - Local Agents collect data and update local NATS
@@ -48,4 +49,9 @@ All messages are in JSON format with individual commands embedded
   - Local NATS scans SERVER NATS for new COMMANDS
   - Local NATS stores SERVER and LOCAL commands and executes
 
-  
+# Nodes And Server Storage
+
+- NATS
+  - JSON files for configuration
+
+ - DEVICES Stored in local NATS Node and SERVER Nats by UUID for each node
