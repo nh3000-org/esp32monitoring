@@ -1,6 +1,6 @@
 # monitoring
 
-A project to monitor a network and report using a ssh terminal dashboard and NATS to move results out of the network for public comsumption.
+A project to monitor a network and report using a ssh terminal dashboard and NATS to move results out of the network for public comsumption.  It is proposed to use a single binary for SNMP and Dashboard functions.
 
 The system uses most archetetures to collect in-network statistics.  It scans its network daily for new devices using ping and SNMP walk to identify devices.  The local NATS server is updated with the devices and status.  Errors are propagated to a MASTER NATS Server for remidation.
 
@@ -54,4 +54,4 @@ All messages are in JSON format with individual commands embedded
 - NATS
   - JSON files for configuration
 
- - DEVICES Stored in local NATS Node and SERVER Nats by UUID for each node
+  - DEVICES Stored in local NATS Node and SERVER Nats by UUID for each node
