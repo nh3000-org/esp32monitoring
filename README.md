@@ -24,7 +24,7 @@ openssl req -new -x509 -key mldsa-privatekey.pem -out mldsa65.crt -days 365 \
 
 # Uses:
 
-SNMP SERVER - https://github.com/slayercat/GoSNMPServer
+SNMP SERVER - https://github.com/nh300-org/snmp GoSNMPServer privatized to snmp
 
 - Provides smtp services for all devices that support MIBS.  Can be used for control in the TUI if supported, ex:  PDU for power control
 
