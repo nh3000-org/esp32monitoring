@@ -6,8 +6,8 @@ import (
 
 	"github.com/gosnmp/gosnmp"
 	"github.com/sirupsen/logrus"
-	"github.com/nh3000-org/snmp"
-	"github.com/nh3000-org/snmp/mibImps"
+	"github.com/nh3000-org/monitoring/cmd/snmp"
+	"github.com/nh3000-org/monitoring/cmd/snmp/mibImps"
 	"github.com/urfave/cli/v2"
 )
 
